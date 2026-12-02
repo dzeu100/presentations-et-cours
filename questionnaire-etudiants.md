@@ -61,17 +61,17 @@ GO, Python, Java, SQL, un peu de R, en outil : PowerBI, Excel, VS CODE, Git/Gith
    | Notion                                                                     | Connue ? (Oui / Un peu / Non) | Où l'avez-vous rencontrée ? |
    | -------------------------------------------------------------------------- | ----------------------------- | --------------------------- |
    | Patrons de conception (GoF) : fabrique, singleton, observateur, stratégie… |        un peu                       |                            |
-   | Injection de dépendances / inversion de contrôle                           |                               |                             |
-   | Architecture en couches, MVC                                               |                               |                             |
-   | Monolithe modulaire                                                        |                               |                             |
-   | Architecture hexagonale (ports et adaptateurs)                             |                               |                             |
-   | Vertical Slice Architecture                                                |                               |                             |
-   | CQRS                                                                       |                               |                             |
-   | Event sourcing                                                             |                               |                             |
-   | Architectures événementielles, bus de messages                             |                               |                             |
-   | Principes SOLID                                                            |                               |                             |
-   | Clean code                                                                 |                               |                             |
-   | Pyramide de tests, tests d'architecture                                    |                               |                             |
+   | Injection de dépendances / inversion de contrôle                           |         non                      |                             |
+   | Architecture en couches, MVC                                               |       non                        |                             |
+   | Monolithe modulaire                                                        |        un peu                       |                             |
+   | Architecture hexagonale (ports et adaptateurs)                             |        oui                       |                             |
+   | Vertical Slice Architecture                                                |        un peu                       |                             |
+   | CQRS                                                                       |   non                             |                             |
+   | Event sourcing                                                             |    un peu                           |                             |
+   | Architectures événementielles, bus de messages                             |            un peu                   |                             |
+   | Principes SOLID                                                            |            un peu                   |                             |
+   | Clean code                                                                 |            oui                   |                             |
+   | Pyramide de tests, tests d'architecture                                    |         un peu                      |                             |
 
 ## 5. Ce que vous avez déjà mis en pratique
 
