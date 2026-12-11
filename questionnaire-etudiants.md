@@ -16,6 +16,8 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 - Année : [2026/2027 ] M1 &nbsp;&nbsp; [ ] M2
 - Groupe de TD (si connu) :
 
+- présent au cours du 14 décembre à 14H
+
 ## 2. Parcours
 
 - Diplôme d'entrée (licence, BUT, école, autre) et année d'obtention : 2026
